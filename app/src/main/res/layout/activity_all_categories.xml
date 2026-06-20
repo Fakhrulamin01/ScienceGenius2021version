@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgpages"
+    tools:context=".allCategories">
+
+
+ <LinearLayout
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:layout_margin="10dp"
+     android:orientation="vertical">
+
+
+     <RelativeLayout
+         android:layout_width="match_parent"
+         android:layout_height="?actionBarSize"
+         android:background="#D9669BEC">
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:padding="10dp"
+             android:text="VIDEOS"
+             android:layout_marginLeft="50dp"
+             android:layout_marginTop="3dp"
+             android:textAllCaps="true"
+             android:textColor="#000000"
+             android:textSize="20sp" />
+
+         <ImageView
+             android:id="@+id/back_pressed"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:layout_centerVertical="true"
+             android:padding="15dp"
+             android:src="@drawable/back" />
+
+
+     </RelativeLayout>
+
+     <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Categories"
+         android:textColor="#000000"
+         android:textSize="30sp"
+         android:fontFamily="@font/bubblegum_sans"
+         android:textAllCaps="true"
+         android:padding="10dp"
+         />
+
+     <RelativeLayout
+         android:layout_width="match_parent"
+         android:layout_height="190dp">
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/round_bk2"
+             android:layout_margin="20dp">
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="Science Skill"
+                 android:textSize="30sp"
+                 android:textColor="#000000"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"/>
+
+             <Button
+                 android:id="@+id/skillbutton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#000000" />
+
+
+
+
+
+
+         </RelativeLayout>
+
+         <ImageView
+             android:layout_width="95dp"
+             android:layout_height="95dp"
+             android:src="@drawable/skillicon"
+             android:layout_marginTop="0dp"
+             android:layout_alignParentRight="true"/>
+
+
+     </RelativeLayout>
+
+     <androidx.cardview.widget.CardView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         app:cardBackgroundColor="#00000000"
+         android:layout_margin="20dp"
+         app:cardElevation="8dp"
+         >
+
+
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/round_bk3">
+
+
+             <ImageView
+                 android:layout_width="100dp"
+                 android:layout_height="match_parent"
+                 android:src="@drawable/microicon"
+                 android:layout_marginLeft="5dp"/>
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="Microorganism"
+                 android:textSize="30sp"
+                 android:textColor="#000000"
+                 android:layout_alignParentRight="true"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"/>
+
+             <Button
+                 android:id="@+id/microButton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#000000" />
+
+         </RelativeLayout>
+
+     </androidx.cardview.widget.CardView>
+
+     <RelativeLayout
+         android:layout_width="match_parent"
+         android:layout_height="190dp">
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/round_bk5"
+             android:layout_margin="20dp">
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="Living Things"
+                 android:textSize="30sp"
+                 android:textColor="#FFFFFF"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"/>
+
+             <Button
+                 android:id="@+id/livingbutton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#FFFFFF" />
+
+
+
+
+
+
+         </RelativeLayout>
+
+         <ImageView
+             android:layout_width="105dp"
+             android:layout_height="105dp"
+             android:src="@drawable/livingicon"
+             android:layout_marginTop="10dp"
+             android:layout_alignParentRight="true"/>
+
+
+     </RelativeLayout>
+
+     <androidx.cardview.widget.CardView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         app:cardBackgroundColor="#00000000"
+         android:layout_margin="20dp"
+         app:cardElevation="8dp"
+         >
+
+
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/food_back">
+
+
+             <ImageView
+                 android:layout_width="120dp"
+                 android:layout_height="match_parent"
+                 android:src="@drawable/magnet"
+                 android:layout_marginLeft="20dp"/>
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="Force"
+                 android:textSize="30sp"
+                 android:textColor="#FFFFFF"
+                 android:layout_alignParentRight="true"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"/>
+
+             <Button
+                 android:id="@+id/forcebutton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#FFFFFF" />
+
+         </RelativeLayout>
+
+     </androidx.cardview.widget.CardView>
+
+     <RelativeLayout
+         android:layout_width="match_parent"
+         android:layout_height="190dp">
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/round_bk2"
+             android:layout_margin="20dp">
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"
+                 android:text="Speed"
+                 android:textColor="#000000"
+                 android:textSize="30sp" />
+
+             <Button
+                 android:id="@+id/speedbutton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:text="@string/expand_all"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:textColor="#000000"
+                 android:layout_alignParentBottom="true"/>
+
+
+
+
+
+
+         </RelativeLayout>
+
+         <ImageView
+             android:layout_width="95dp"
+             android:layout_height="95dp"
+             android:src="@drawable/skillicon"
+             android:layout_marginTop="0dp"
+             android:layout_alignParentRight="true"/>
+
+
+     </RelativeLayout>
+
+     <androidx.cardview.widget.CardView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         app:cardBackgroundColor="#00000000"
+         android:layout_margin="20dp"
+         app:cardElevation="8dp"
+         >
+
+
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/round_bk3">
+
+
+             <ImageView
+                 android:layout_width="100dp"
+                 android:layout_height="match_parent"
+                 android:src="@drawable/microicon"
+                 android:layout_marginLeft="5dp"/>
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentRight="true"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"
+                 android:text="Eclipse"
+                 android:textColor="#000000"
+                 android:textSize="30sp" />
+
+             <Button
+                 android:id="@+id/eclipseButton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#000000" />
+
+         </RelativeLayout>
+
+     </androidx.cardview.widget.CardView>
+
+     <RelativeLayout
+         android:layout_width="match_parent"
+         android:layout_height="190dp">
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/round_bk5"
+             android:layout_margin="20dp">
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"
+                 android:text="Constellation"
+                 android:textColor="#FFFFFF"
+                 android:textSize="30sp" />
+
+             <Button
+                 android:id="@+id/constellationButton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#FFFFFF" />
+
+
+
+
+
+
+         </RelativeLayout>
+
+         <ImageView
+             android:layout_width="105dp"
+             android:layout_height="105dp"
+             android:src="@drawable/livingicon"
+             android:layout_marginTop="10dp"
+             android:layout_alignParentRight="true"/>
+
+
+     </RelativeLayout>
+
+     <androidx.cardview.widget.CardView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         app:cardBackgroundColor="#00000000"
+         android:layout_margin="20dp"
+         app:cardElevation="8dp"
+         >
+
+
+
+         <RelativeLayout
+             android:layout_width="match_parent"
+             android:layout_height="150dp"
+             android:background="@drawable/food_back">
+
+
+             <ImageView
+                 android:layout_width="120dp"
+                 android:layout_height="match_parent"
+                 android:src="@drawable/magnet"
+                 android:layout_marginLeft="20dp"/>
+
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentRight="true"
+                 android:fontFamily="@font/baloo"
+                 android:padding="25dp"
+                 android:text="Machine"
+                 android:textColor="#FFFFFF"
+                 android:textSize="30sp" />
+
+             <Button
+                 android:id="@+id/machineButton"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_alignParentRight="true"
+                 android:layout_alignParentBottom="true"
+                 android:background="#00000000"
+                 android:padding="20dp"
+                 android:text="@string/expand_all"
+                 android:textColor="#FFFFFF" />
+
+         </RelativeLayout>
+
+     </androidx.cardview.widget.CardView>
+
+
+
+
+ </LinearLayout>
+
+
+</ScrollView>

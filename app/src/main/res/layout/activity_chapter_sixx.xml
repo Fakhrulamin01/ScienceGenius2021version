@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgpages"
+    tools:context=".chapterSixx">
+
+    <ScrollView
+        android:id="@+id/scrollViewconstellation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/toolbar2">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <TextView
+                android:id="@+id/textViewcons"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/scrollViewconstellation"
+                android:layout_centerHorizontal="true"
+                android:layout_marginLeft="195dp"
+                android:layout_marginTop="5dp"
+                android:text="FORCE"
+                android:fontFamily="@font/bubblegum_sans"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+
+            <ImageView
+                android:id="@+id/imageViewcc11"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force1" />
+            <ImageView
+                android:id="@+id/imageViewccc12"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force2" />
+            <ImageView
+                android:id="@+id/imageViewccc11"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force3" />
+            <ImageView
+                android:id="@+id/imageViewc142"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force4" />
+            <ImageView
+                android:id="@+id/imageViewc611"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force5" />
+            <ImageView
+                android:id="@+id/imageViewc1f2"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force6" />
+            <ImageView
+                android:id="@+id/imageViewc11c"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force7" />
+            <ImageView
+                android:id="@+id/imageViewcd12"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force8" />
+            <ImageView
+                android:id="@+id/imageViewscd12"
+                android:layout_width="wrap_content"
+                android:layout_height="570dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/force9" />
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9669BEC"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:title="          ScienceGenius"
+        app:titleTextColor="#000000" />
+
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="14dp"
+        app:srcCompat="@drawable/back" />
+
+
+
+
+
+</RelativeLayout>

@@ -1,0 +1,492 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1122704 bytes for Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:389), pid=9996, tid=0x0000000000000c20
+#
+# JRE version: OpenJDK Runtime Environment (8.0_242-b01) (build 1.8.0_242-release-1644-b01)
+# Java VM: OpenJDK 64-Bit Server VM (25.242-b01 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000000001754c000):  JavaThread "C2 CompilerThread1" daemon [_thread_in_native, id=3104, stack(0x0000000019d10000,0x0000000019e10000)]
+
+Stack: [0x0000000019d10000,0x0000000019e10000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+Current CompileTask:
+C2:5387629 19236 %     4       com.android.tools.r8.ir.optimize.l::p @ 66 (1059 bytes)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x0000000020566000 JavaThread "Cache worker for Java compile cache (D:\ScienceGenius\.gradle\6.5\javaCompile)" [_thread_blocked, id=22896, stack(0x00000000318d0000,0x00000000319d0000)]
+  0x0000000020563000 JavaThread "Cache worker for Java compile cache (C:\Users\user\.gradle\caches\6.5\javaCompile)" [_thread_blocked, id=18612, stack(0x00000000317d0000,0x00000000318d0000)]
+  0x000000002055a800 JavaThread "stdout" [_thread_in_native, id=21936, stack(0x00000000312d0000,0x00000000313d0000)]
+  0x0000000020561800 JavaThread "stderr" [_thread_in_native, id=2252, stack(0x00000000311d0000,0x00000000312d0000)]
+  0x000000002055a000 JavaThread "stdout" [_thread_in_native, id=18288, stack(0x00000000310d0000,0x00000000311d0000)]
+  0x0000000020560800 JavaThread "stderr" [_thread_in_native, id=14684, stack(0x0000000030fd0000,0x00000000310d0000)]
+  0x000000002055e800 JavaThread "stdout" [_thread_in_native, id=23240, stack(0x0000000030ed0000,0x0000000030fd0000)]
+  0x000000002055d800 JavaThread "stderr" [_thread_in_native, id=19056, stack(0x0000000030dd0000,0x0000000030ed0000)]
+  0x0000000020560000 JavaThread "stdout" [_thread_in_native, id=13508, stack(0x0000000030cd0000,0x0000000030dd0000)]
+  0x000000002055f000 JavaThread "stderr" [_thread_in_native, id=15420, stack(0x0000000030bd0000,0x0000000030cd0000)]
+  0x000000002055d000 JavaThread "stdout" [_thread_in_native, id=21372, stack(0x0000000030ad0000,0x0000000030bd0000)]
+  0x000000002055c000 JavaThread "stderr" [_thread_in_native, id=21496, stack(0x00000000309d0000,0x0000000030ad0000)]
+  0x000000001e777800 JavaThread "stdout" [_thread_in_native, id=10328, stack(0x00000000308d0000,0x00000000309d0000)]
+  0x000000001e776000 JavaThread "stderr" [_thread_in_native, id=11820, stack(0x00000000307d0000,0x00000000308d0000)]
+  0x000000001e777000 JavaThread "stdout" [_thread_in_native, id=17200, stack(0x00000000306d0000,0x00000000307d0000)]
+  0x000000001e775800 JavaThread "stderr" [_thread_in_native, id=6612, stack(0x0000000030480000,0x0000000030580000)]
+  0x000000001e774800 JavaThread "pool-4-thread-1" [_thread_blocked, id=15244, stack(0x00000000305d0000,0x00000000306d0000)]
+  0x000000001e773000 JavaThread "WorkerExecutor Queue Thread 8" [_thread_blocked, id=21156, stack(0x0000000030380000,0x0000000030480000)]
+  0x000000001e76b800 JavaThread "WorkerExecutor Queue Thread 7" [_thread_blocked, id=13864, stack(0x0000000030280000,0x0000000030380000)]
+  0x000000001e771800 JavaThread "WorkerExecutor Queue Thread 6" [_thread_blocked, id=21596, stack(0x0000000030180000,0x0000000030280000)]
+  0x000000001e771000 JavaThread "WorkerExecutor Queue Thread 5" [_thread_blocked, id=12560, stack(0x0000000030080000,0x0000000030180000)]
+  0x000000001e770000 JavaThread "WorkerExecutor Queue Thread 4" [_thread_blocked, id=21300, stack(0x000000002ff80000,0x0000000030080000)]
+  0x000000001e76d000 JavaThread "WorkerExecutor Queue Thread 3" [_thread_blocked, id=10332, stack(0x000000002fe80000,0x000000002ff80000)]
+  0x000000001e772800 JavaThread "WorkerExecutor Queue Thread 2" [_thread_blocked, id=13676, stack(0x000000002fd80000,0x000000002fe80000)]
+  0x000000001e76c800 JavaThread "WorkerExecutor Queue" [_thread_blocked, id=12604, stack(0x000000002fc80000,0x000000002fd80000)]
+  0x000000001e76e000 JavaThread "Cache worker for execution history cache (D:\ScienceGenius\.gradle\6.5\executionHistory)" [_thread_in_native, id=20100, stack(0x000000002f980000,0x000000002fa80000)]
+  0x000000001e76b000 JavaThread "Execution worker for ':' Thread 7" [_thread_blocked, id=14284, stack(0x000000002f880000,0x000000002f980000)]
+  0x000000001e76a000 JavaThread "Execution worker for ':' Thread 6" [_thread_blocked, id=12208, stack(0x000000002f780000,0x000000002f880000)]
+  0x000000001e769800 JavaThread "Execution worker for ':' Thread 5" [_thread_blocked, id=15028, stack(0x000000002f680000,0x000000002f780000)]
+  0x000000001b028800 JavaThread "Execution worker for ':' Thread 4" [_thread_blocked, id=17792, stack(0x000000002f580000,0x000000002f680000)]
+  0x000000001b028000 JavaThread "Execution worker for ':' Thread 3" [_thread_blocked, id=21200, stack(0x000000002f480000,0x000000002f580000)]
+  0x000000001b02b800 JavaThread "Execution worker for ':' Thread 2" [_thread_blocked, id=16520, stack(0x000000002d8d0000,0x000000002d9d0000)]
+  0x000000001b027000 JavaThread "Execution worker for ':'" [_thread_blocked, id=13124, stack(0x000000002d320000,0x000000002d420000)]
+  0x000000001b026800 JavaThread "Cache worker for file content cache (D:\ScienceGenius\.gradle\6.5\fileContent)" [_thread_blocked, id=19912, stack(0x000000002d020000,0x000000002d120000)]
+  0x000000001b02a000 JavaThread "Cache worker for Build Output Cleanup Cache (D:\ScienceGenius\.gradle\buildOutputCleanup)" [_thread_blocked, id=180, stack(0x000000002cf20000,0x000000002d020000)]
+  0x000000001b029800 JavaThread "jar transforms Thread 184" [_thread_blocked, id=20788, stack(0x000000002c800000,0x000000002c900000)]
+  0x000000001b01f800 JavaThread "jar transforms Thread 183" [_thread_blocked, id=6428, stack(0x000000002a6f0000,0x000000002a7f0000)]
+  0x000000001b020800 JavaThread "jar transforms Thread 182" [_thread_blocked, id=20956, stack(0x000000002a5f0000,0x000000002a6f0000)]
+  0x000000001b025800 JavaThread "jar transforms Thread 181" [_thread_blocked, id=13548, stack(0x000000002a4f0000,0x000000002a5f0000)]
+  0x000000001b01e000 JavaThread "jar transforms Thread 180" [_thread_blocked, id=20668, stack(0x000000002a3f0000,0x000000002a4f0000)]
+  0x000000001b01f000 JavaThread "jar transforms Thread 179" [_thread_blocked, id=23368, stack(0x000000002a2f0000,0x000000002a3f0000)]
+  0x000000001b025000 JavaThread "jar transforms Thread 178" [_thread_blocked, id=11112, stack(0x000000002a1f0000,0x000000002a2f0000)]
+  0x000000001b01d800 JavaThread "jar transforms Thread 177" [_thread_blocked, id=416, stack(0x000000002a0f0000,0x000000002a1f0000)]
+  0x000000001b024000 JavaThread "jar transforms Thread 176" [_thread_blocked, id=18392, stack(0x0000000029ff0000,0x000000002a0f0000)]
+  0x000000001b023800 JavaThread "jar transforms Thread 175" [_thread_blocked, id=7944, stack(0x0000000029ef0000,0x0000000029ff0000)]
+  0x000000001b022800 JavaThread "jar transforms Thread 174" [_thread_blocked, id=9468, stack(0x0000000029cf0000,0x0000000029df0000)]
+  0x000000001b01c800 JavaThread "jar transforms Thread 173" [_thread_blocked, id=12140, stack(0x0000000029bf0000,0x0000000029cf0000)]
+  0x000000001b021000 JavaThread "jar transforms Thread 172" [_thread_blocked, id=14216, stack(0x0000000029af0000,0x0000000029bf0000)]
+  0x000000001b022000 JavaThread "jar transforms Thread 171" [_thread_blocked, id=8856, stack(0x00000000299f0000,0x0000000029af0000)]
+  0x000000001c7e6800 JavaThread "jar transforms Thread 170" [_thread_blocked, id=7776, stack(0x00000000298f0000,0x00000000299f0000)]
+  0x000000001c7e5800 JavaThread "jar transforms Thread 169" [_thread_blocked, id=20144, stack(0x00000000297f0000,0x00000000298f0000)]
+  0x000000001c7e5000 JavaThread "jar transforms Thread 168" [_thread_blocked, id=14076, stack(0x00000000296f0000,0x00000000297f0000)]
+  0x000000001c7e2000 JavaThread "jar transforms Thread 167" [_thread_blocked, id=15352, stack(0x00000000295f0000,0x00000000296f0000)]
+  0x000000001c7e1000 JavaThread "jar transforms Thread 166" [_thread_blocked, id=4156, stack(0x00000000294f0000,0x00000000295f0000)]
+  0x000000001c7e3800 JavaThread "jar transforms Thread 165" [_thread_blocked, id=16880, stack(0x00000000293f0000,0x00000000294f0000)]
+  0x000000001c7e4000 JavaThread "jar transforms Thread 164" [_thread_blocked, id=13400, stack(0x00000000292f0000,0x00000000293f0000)]
+  0x000000001c7e2800 JavaThread "jar transforms Thread 163" [_thread_blocked, id=11140, stack(0x00000000291f0000,0x00000000292f0000)]
+  0x000000001c7e0800 JavaThread "jar transforms Thread 162" [_thread_blocked, id=1840, stack(0x00000000290f0000,0x00000000291f0000)]
+  0x000000001c7d9000 JavaThread "jar transforms Thread 161" [_thread_blocked, id=6696, stack(0x0000000028ff0000,0x00000000290f0000)]
+  0x000000001c7df800 JavaThread "jar transforms Thread 160" [_thread_blocked, id=5372, stack(0x0000000028ef0000,0x0000000028ff0000)]
+  0x000000001c7d8000 JavaThread "jar transforms Thread 159" [_thread_blocked, id=23188, stack(0x0000000028df0000,0x0000000028ef0000)]
+  0x000000001c7de000 JavaThread "jar transforms Thread 158" [_thread_blocked, id=7948, stack(0x0000000028cf0000,0x0000000028df0000)]
+  0x000000001c7df000 JavaThread "jar transforms Thread 157" [_thread_blocked, id=17464, stack(0x0000000028bf0000,0x0000000028cf0000)]
+  0x000000001c7d9800 JavaThread "jar transforms Thread 156" [_thread_blocked, id=2132, stack(0x0000000028af0000,0x0000000028bf0000)]
+  0x000000001c7dc000 JavaThread "jar transforms Thread 155" [_thread_blocked, id=14300, stack(0x00000000289f0000,0x0000000028af0000)]
+  0x000000001c7db000 JavaThread "jar transforms Thread 154" [_thread_blocked, id=22520, stack(0x00000000288f0000,0x00000000289f0000)]
+  0x000000001c7dd800 JavaThread "jar transforms Thread 153" [_thread_blocked, id=4192, stack(0x00000000287f0000,0x00000000288f0000)]
+  0x000000001c7d7800 JavaThread "jar transforms Thread 152" [_thread_blocked, id=22768, stack(0x00000000286f0000,0x00000000287f0000)]
+  0x000000001c7dc800 JavaThread "jar transforms Thread 151" [_thread_blocked, id=22284, stack(0x00000000285f0000,0x00000000286f0000)]
+  0x000000001c7da800 JavaThread "jar transforms Thread 150" [_thread_blocked, id=17100, stack(0x00000000284f0000,0x00000000285f0000)]
+  0x000000001be5c000 JavaThread "jar transforms Thread 149" [_thread_blocked, id=8044, stack(0x00000000283f0000,0x00000000284f0000)]
+  0x000000001be5d800 JavaThread "jar transforms Thread 148" [_thread_blocked, id=22708, stack(0x00000000282f0000,0x00000000283f0000)]
+  0x000000001be5c800 JavaThread "jar transforms Thread 147" [_thread_blocked, id=16564, stack(0x00000000281f0000,0x00000000282f0000)]
+  0x000000001be5b000 JavaThread "jar transforms Thread 146" [_thread_blocked, id=13980, stack(0x00000000280f0000,0x00000000281f0000)]
+  0x000000001be5e000 JavaThread "jar transforms Thread 145" [_thread_blocked, id=21164, stack(0x0000000027ff0000,0x00000000280f0000)]
+  0x000000001be5f000 JavaThread "jar transforms Thread 144" [_thread_blocked, id=18336, stack(0x0000000027ef0000,0x0000000027ff0000)]
+  0x000000001be60800 JavaThread "jar transforms Thread 143" [_thread_blocked, id=19800, stack(0x0000000027df0000,0x0000000027ef0000)]
+  0x000000001be62000 JavaThread "jar transforms Thread 142" [_thread_blocked, id=10236, stack(0x0000000027cf0000,0x0000000027df0000)]
+  0x000000001e5c0000 JavaThread "jar transforms Thread 141" [_thread_blocked, id=3448, stack(0x0000000027bf0000,0x0000000027cf0000)]
+  0x000000001e5bf800 JavaThread "jar transforms Thread 140" [_thread_blocked, id=4272, stack(0x0000000027af0000,0x0000000027bf0000)]
+  0x000000001e5be800 JavaThread "jar transforms Thread 139" [_thread_blocked, id=16404, stack(0x00000000279f0000,0x0000000027af0000)]
+  0x000000001e5be000 JavaThread "jar transforms Thread 138" [_thread_blocked, id=9544, stack(0x00000000278f0000,0x00000000279f0000)]
+  0x000000001e5bc800 JavaThread "jar transforms Thread 137" [_thread_blocked, id=14456, stack(0x00000000277f0000,0x00000000278f0000)]
+  0x000000001e5ba800 JavaThread "jar transforms Thread 136" [_thread_blocked, id=4008, stack(0x00000000276f0000,0x00000000277f0000)]
+  0x000000001e5bd000 JavaThread "jar transforms Thread 135" [_thread_blocked, id=18656, stack(0x00000000275f0000,0x00000000276f0000)]
+  0x000000001e5bb800 JavaThread "jar transforms Thread 134" [_thread_blocked, id=22748, stack(0x00000000274f0000,0x00000000275f0000)]
+  0x000000001e5b3000 JavaThread "jar transforms Thread 133" [_thread_blocked, id=21828, stack(0x00000000273f0000,0x00000000274f0000)]
+  0x000000001e5ba000 JavaThread "jar transforms Thread 132" [_thread_blocked, id=4268, stack(0x00000000272f0000,0x00000000273f0000)]
+  0x000000001e5b2800 JavaThread "jar transforms Thread 131" [_thread_blocked, id=4776, stack(0x00000000271f0000,0x00000000272f0000)]
+  0x000000001e5b8800 JavaThread "jar transforms Thread 130" [_thread_blocked, id=20860, stack(0x00000000270f0000,0x00000000271f0000)]
+  0x000000001e5b4000 JavaThread "jar transforms Thread 129" [_thread_blocked, id=17248, stack(0x0000000026ff0000,0x00000000270f0000)]
+  0x000000001e5b7800 JavaThread "jar transforms Thread 128" [_thread_blocked, id=17420, stack(0x0000000026ef0000,0x0000000026ff0000)]
+  0x00000000207f4800 JavaThread "jar transforms Thread 127" [_thread_blocked, id=15548, stack(0x0000000026df0000,0x0000000026ef0000)]
+  0x00000000207f3000 JavaThread "jar transforms Thread 126" [_thread_blocked, id=12216, stack(0x0000000026cf0000,0x0000000026df0000)]
+  0x00000000207f2800 JavaThread "jar transforms Thread 125" [_thread_blocked, id=7648, stack(0x0000000026bf0000,0x0000000026cf0000)]
+  0x00000000207f1800 JavaThread "jar transforms Thread 124" [_thread_blocked, id=7368, stack(0x0000000026af0000,0x0000000026bf0000)]
+  0x00000000207f4000 JavaThread "jar transforms Thread 123" [_thread_blocked, id=19824, stack(0x00000000269f0000,0x0000000026af0000)]
+  0x00000000207ea000 JavaThread "jar transforms Thread 122" [_thread_blocked, id=2944, stack(0x00000000268f0000,0x00000000269f0000)]
+  0x00000000207f1000 JavaThread "jar transforms Thread 121" [_thread_blocked, id=16596, stack(0x00000000267f0000,0x00000000268f0000)]
+  0x00000000207e9000 JavaThread "jar transforms Thread 120" [_thread_blocked, id=2176, stack(0x00000000266f0000,0x00000000267f0000)]
+  0x00000000207f0000 JavaThread "jar transforms Thread 119" [_thread_blocked, id=21632, stack(0x00000000265f0000,0x00000000266f0000)]
+  0x00000000207eb800 JavaThread "jar transforms Thread 118" [_thread_blocked, id=14524, stack(0x00000000264f0000,0x00000000265f0000)]
+  0x00000000207ef800 JavaThread "jar transforms Thread 117" [_thread_blocked, id=20840, stack(0x00000000263f0000,0x00000000264f0000)]
+  0x00000000207ee000 JavaThread "jar transforms Thread 116" [_thread_blocked, id=7408, stack(0x00000000262f0000,0x00000000263f0000)]
+  0x00000000207ea800 JavaThread "jar transforms Thread 115" [_thread_blocked, id=12760, stack(0x00000000261f0000,0x00000000262f0000)]
+  0x00000000207ec800 JavaThread "jar transforms Thread 114" [_thread_blocked, id=20292, stack(0x00000000260f0000,0x00000000261f0000)]
+  0x00000000207ee800 JavaThread "jar transforms Thread 113" [_thread_blocked, id=8816, stack(0x0000000025ff0000,0x00000000260f0000)]
+  0x00000000207ed000 JavaThread "jar transforms Thread 112" [_thread_blocked, id=10420, stack(0x0000000025ef0000,0x0000000025ff0000)]
+  0x000000001c43b000 JavaThread "jar transforms Thread 111" [_thread_blocked, id=22432, stack(0x0000000025bf0000,0x0000000025cf0000)]
+  0x000000001c439800 JavaThread "jar transforms Thread 110" [_thread_blocked, id=13816, stack(0x0000000025af0000,0x0000000025bf0000)]
+  0x000000001c43a000 JavaThread "jar transforms Thread 109" [_thread_blocked, id=21984, stack(0x00000000259f0000,0x0000000025af0000)]
+  0x000000001c43b800 JavaThread "jar transforms Thread 108" [_thread_blocked, id=16920, stack(0x00000000258f0000,0x00000000259f0000)]
+  0x000000001c438800 JavaThread "jar transforms Thread 107" [_thread_blocked, id=19084, stack(0x00000000257f0000,0x00000000258f0000)]
+  0x000000001c438000 JavaThread "jar transforms Thread 106" [_thread_blocked, id=4960, stack(0x00000000256f0000,0x00000000257f0000)]
+  0x000000001c437000 JavaThread "jar transforms Thread 105" [_thread_blocked, id=1652, stack(0x00000000255f0000,0x00000000256f0000)]
+  0x000000001c432000 JavaThread "jar transforms Thread 104" [_thread_blocked, id=4312, stack(0x00000000254f0000,0x00000000255f0000)]
+  0x000000001c436800 JavaThread "jar transforms Thread 103" [_thread_blocked, id=11584, stack(0x0000000023c00000,0x0000000023d00000)]
+  0x000000001c42f000 JavaThread "jar transforms Thread 102" [_thread_blocked, id=18136, stack(0x0000000023300000,0x0000000023400000)]
+  0x000000001c430800 JavaThread "jar transforms Thread 101" [_thread_blocked, id=11100, stack(0x0000000023200000,0x0000000023300000)]
+  0x000000001c435800 JavaThread "jar transforms Thread 100" [_thread_blocked, id=14296, stack(0x0000000023100000,0x0000000023200000)]
+  0x000000001c42e000 JavaThread "jar transforms Thread 99" [_thread_blocked, id=12920, stack(0x0000000022e00000,0x0000000022f00000)]
+  0x000000001c435000 JavaThread "jar transforms Thread 98" [_thread_blocked, id=2008, stack(0x0000000022d00000,0x0000000022e00000)]
+  0x000000001c434000 JavaThread "jar transforms Thread 97" [_thread_blocked, id=10108, stack(0x0000000022c00000,0x0000000022d00000)]
+  0x000000001c42d800 JavaThread "jar transforms Thread 96" [_thread_blocked, id=18648, stack(0x0000000022b00000,0x0000000022c00000)]
+  0x000000001c42c800 JavaThread "jar transforms Thread 95" [_thread_blocked, id=17956, stack(0x0000000022a00000,0x0000000022b00000)]
+  0x000000001c432800 JavaThread "jar transforms Thread 94" [_thread_blocked, id=2800, stack(0x0000000022900000,0x0000000022a00000)]
+  0x000000001c42f800 JavaThread "jar transforms Thread 93" [_thread_blocked, id=17148, stack(0x0000000022800000,0x0000000022900000)]
+  0x000000002420f000 JavaThread "Build operations Thread 8" [_thread_blocked, id=15672, stack(0x0000000022700000,0x0000000022800000)]
+  0x000000002420e000 JavaThread "Build operations Thread 7" [_thread_blocked, id=16116, stack(0x0000000022500000,0x0000000022600000)]
+  0x000000002420c000 JavaThread "Build operations Thread 6" [_thread_blocked, id=20088, stack(0x0000000022400000,0x0000000022500000)]
+  0x000000002420f800 JavaThread "Build operations Thread 5" [_thread_blocked, id=13652, stack(0x0000000022300000,0x0000000022400000)]
+  0x000000002420b000 JavaThread "Build operations Thread 4" [_thread_blocked, id=7140, stack(0x0000000022200000,0x0000000022300000)]
+  0x000000002420a800 JavaThread "Build operations Thread 3" [_thread_blocked, id=12780, stack(0x0000000021e60000,0x0000000021f60000)]
+  0x000000002420d800 JavaThread "Build operations Thread 2" [_thread_blocked, id=19436, stack(0x0000000021d60000,0x0000000021e60000)]
+  0x000000002420c800 JavaThread "Build operations" [_thread_blocked, id=20120, stack(0x0000000021c60000,0x0000000021d60000)]
+  0x0000000024203000 JavaThread "Cache worker for cache directory md-rule (C:\Users\user\.gradle\caches\6.5\md-rule)" [_thread_blocked, id=2656, stack(0x0000000021b60000,0x0000000021c60000)]
+  0x0000000024209800 JavaThread "Cache worker for cache directory md-supplier (C:\Users\user\.gradle\caches\6.5\md-supplier)" [_thread_blocked, id=1572, stack(0x0000000021a60000,0x0000000021b60000)]
+  0x0000000024204800 JavaThread "Cache worker for checksums cache (D:\ScienceGenius\.gradle\checksums)" [_thread_blocked, id=20512, stack(0x00000000208a0000,0x00000000209a0000)]
+  0x0000000024209000 JavaThread "Cache worker for file hash cache (D:\ScienceGenius\.gradle\6.5\fileHashes)" [_thread_blocked, id=19620, stack(0x000000001f710000,0x000000001f810000)]
+  0x0000000024202000 JavaThread "Thread-134" [_thread_blocked, id=8908, stack(0x000000001f610000,0x000000001f710000)]
+  0x0000000024206800 JavaThread "Stdin handler" [_thread_blocked, id=22224, stack(0x000000001f510000,0x000000001f610000)]
+  0x0000000024205000 JavaThread "Asynchronous log dispatcher for DefaultDaemonConnection: socket connection from /127.0.0.1:15320 to /127.0.0.1:1037" [_thread_blocked, id=17256, stack(0x000000001dd40000,0x000000001de40000)]
+  0x0000000024203800 JavaThread "Daemon worker Thread 2" [_thread_blocked, id=10728, stack(0x000000001da40000,0x000000001db40000)]
+  0x0000000024206000 JavaThread "Cancel handler" [_thread_blocked, id=12248, stack(0x000000001d940000,0x000000001da40000)]
+  0x0000000024201800 JavaThread "Handler for socket connection from /127.0.0.1:15320 to /127.0.0.1:1037" [_thread_in_native, id=13600, stack(0x000000001d640000,0x000000001d740000)]
+  0x0000000024208000 JavaThread "Daemon Thread 2" [_thread_blocked, id=2136, stack(0x000000001d540000,0x000000001d640000)]
+  0x000000001e5b1800 JavaThread "Memory manager" [_thread_blocked, id=11028, stack(0x000000002adf0000,0x000000002aef0000)]
+  0x00000000207f7000 JavaThread "Cache worker for file content cache (C:\Users\user\.gradle\caches\6.5\fileContent)" [_thread_blocked, id=8904, stack(0x0000000023b00000,0x0000000023c00000)]
+  0x00000000207f5800 JavaThread "Cache worker for execution history cache (C:\Users\user\.gradle\caches\6.5\executionHistory)" [_thread_blocked, id=22260, stack(0x0000000023600000,0x0000000023700000)]
+  0x000000001be5f800 JavaThread "Cache worker for file hash cache (C:\Users\user\.gradle\caches\6.5\fileHashes)" [_thread_blocked, id=3880, stack(0x000000001e240000,0x000000001e340000)]
+  0x000000001be61000 JavaThread "File lock request listener" [_thread_in_native, id=19692, stack(0x000000001e140000,0x000000001e240000)]
+  0x000000001be5a800 JavaThread "Cache worker for journal cache (C:\Users\user\.gradle\caches\journal-1)" [_thread_blocked, id=3916, stack(0x000000001e040000,0x000000001e140000)]
+  0x000000001bc88000 JavaThread "Daemon periodic checks" [_thread_blocked, id=7576, stack(0x000000001d440000,0x000000001d540000)]
+  0x000000001bcc4000 JavaThread "Incoming local TCP Connector on port 15320" [_thread_in_native, id=11248, stack(0x000000001d1f0000,0x000000001d2f0000)]
+  0x000000001bcaa800 JavaThread "Daemon health stats" [_thread_blocked, id=21228, stack(0x000000001cbb0000,0x000000001ccb0000)]
+  0x00000000193db800 JavaThread "Service Thread" daemon [_thread_blocked, id=14528, stack(0x000000001a010000,0x000000001a110000)]
+  0x000000001934f800 JavaThread "C1 CompilerThread3" daemon [_thread_blocked, id=12576, stack(0x0000000019f10000,0x000000001a010000)]
+  0x0000000019348000 JavaThread "C2 CompilerThread2" daemon [_thread_blocked, id=22996, stack(0x0000000019e10000,0x0000000019f10000)]
+=>0x000000001754c000 JavaThread "C2 CompilerThread1" daemon [_thread_in_native, id=3104, stack(0x0000000019d10000,0x0000000019e10000)]
+  0x0000000019342800 JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=16448, stack(0x0000000019c10000,0x0000000019d10000)]
+  0x0000000019341000 JavaThread "Attach Listener" daemon [_thread_blocked, id=20760, stack(0x0000000019b10000,0x0000000019c10000)]
+  0x0000000019340000 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=3996, stack(0x0000000019a10000,0x0000000019b10000)]
+  0x00000000024cd800 JavaThread "Finalizer" daemon [_thread_blocked, id=15512, stack(0x0000000019810000,0x0000000019910000)]
+  0x000000001753c800 JavaThread "Reference Handler" daemon [_thread_blocked, id=4916, stack(0x0000000019710000,0x0000000019810000)]
+  0x00000000009dd800 JavaThread "main" [_thread_blocked, id=22220, stack(0x00000000021f0000,0x00000000022f0000)]
+
+Other Threads:
+  0x0000000017537000 VMThread [stack: 0x0000000019210000,0x0000000019310000] [id=12816]
+  0x000000001935f800 WatcherThread [stack: 0x000000001a110000,0x000000001a210000] [id=16508]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+heap address: 0x0000000080000000, size: 2048 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+Heap:
+ PSYoungGen      total 547328K, used 242261K [0x00000000d5580000, 0x0000000100000000, 0x0000000100000000)
+  eden space 468992K, 41% used [0x00000000d5580000,0x00000000e1538a08,0x00000000f1f80000)
+  from space 78336K, 58% used [0x00000000f1f80000,0x00000000f4c5cbe8,0x00000000f6c00000)
+  to   space 79872K, 0% used [0x00000000fb200000,0x00000000fb200000,0x0000000100000000)
+ ParOldGen       total 309248K, used 120291K [0x0000000080000000, 0x0000000092e00000, 0x00000000d5580000)
+  object space 309248K, 38% used [0x0000000080000000,0x0000000087578e18,0x0000000092e00000)
+ Metaspace       used 105901K, capacity 110950K, committed 111564K, reserved 1146880K
+  class space    used 13936K, capacity 14922K, committed 15092K, reserved 1048576K
+
+Card table byte_map: [0x0000000011890000,0x0000000011ca0000] byte_map_base: 0x0000000011490000
+
+Marking Bits: (ParMarkBitMap*) 0x0000000071fbf030
+ Begin Bits: [0x0000000012750000, 0x0000000014750000)
+ End Bits:   [0x0000000014750000, 0x0000000016750000)
+
+Polling page: 0x0000000000990000
+
+CodeCache: size=245760Kb used=54254Kb max_used=54269Kb free=191505Kb
+ bounds [0x00000000024d0000, 0x0000000005a10000, 0x00000000114d0000]
+ total_blobs=16733 nmethods=15811 adapters=832
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 5387.504 Thread 0x000000001934f800 nmethod 19496 0x00000000059f4750 code [0x00000000059f48a0, 0x00000000059f49b0]
+Event: 5387.504 Thread 0x0000000019348000 nmethod 19489 0x00000000059fd850 code [0x00000000059fd9a0, 0x00000000059fdad8]
+Event: 5387.504 Thread 0x0000000019348000 19493       4       com.android.tools.r8.dex.t::a (13 bytes)
+Event: 5387.538 Thread 0x0000000019348000 nmethod 19493 0x0000000005a01650 code [0x0000000005a01800, 0x0000000005a02278]
+Event: 5387.538 Thread 0x0000000019348000 19497       4       java.util.Collections$SetFromMap::isEmpty (10 bytes)
+Event: 5387.540 Thread 0x0000000019348000 nmethod 19497 0x00000000059fd590 code [0x00000000059fd6e0, 0x00000000059fd798]
+Event: 5387.546 Thread 0x0000000019348000 19498       4       org.gradle.internal.vfs.DefaultAdditiveCacheLocations::isInsideAdditiveCache (11 bytes)
+Event: 5387.548 Thread 0x0000000019348000 nmethod 19498 0x00000000059fd210 code [0x00000000059fd360, 0x00000000059fd448]
+Event: 5387.554 Thread 0x000000001934f800 19499       3       org.gradle.internal.time.DefaultCountdownTimer::hasExpired (15 bytes)
+Event: 5387.555 Thread 0x000000001934f800 nmethod 19499 0x00000000059f54d0 code [0x00000000059f5680, 0x00000000059f5c70]
+
+GC Heap History (10 events):
+Event: 14.726 GC heap before
+{Heap before GC invocations=11 (full 3):
+ PSYoungGen      total 364032K, used 343040K [0x00000000d5580000, 0x00000000f1f80000, 0x0000000100000000)
+  eden space 343040K, 100% used [0x00000000d5580000,0x00000000ea480000,0x00000000ea480000)
+  from space 20992K, 0% used [0x00000000ea480000,0x00000000ea480000,0x00000000eb900000)
+  to   space 26624K, 0% used [0x00000000f0580000,0x00000000f0580000,0x00000000f1f80000)
+ ParOldGen       total 161792K, used 37541K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 23% used [0x0000000080000000,0x00000000824a9440,0x0000000089e00000)
+ Metaspace       used 72199K, capacity 75896K, committed 75992K, reserved 1114112K
+  class space    used 10003K, capacity 10733K, committed 10752K, reserved 1048576K
+Event: 14.768 GC heap after
+Heap after GC invocations=11 (full 3):
+ PSYoungGen      total 437248K, used 26619K [0x00000000d5580000, 0x00000000f6e80000, 0x0000000100000000)
+  eden space 410624K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000ee680000)
+  from space 26624K, 99% used [0x00000000f0580000,0x00000000f1f7eec8,0x00000000f1f80000)
+  to   space 31744K, 0% used [0x00000000ee680000,0x00000000ee680000,0x00000000f0580000)
+ ParOldGen       total 161792K, used 39034K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 24% used [0x0000000080000000,0x000000008261e870,0x0000000089e00000)
+ Metaspace       used 72199K, capacity 75896K, committed 75992K, reserved 1114112K
+  class space    used 10003K, capacity 10733K, committed 10752K, reserved 1048576K
+}
+Event: 5338.094 GC heap before
+{Heap before GC invocations=12 (full 3):
+ PSYoungGen      total 437248K, used 437243K [0x00000000d5580000, 0x00000000f6e80000, 0x0000000100000000)
+  eden space 410624K, 100% used [0x00000000d5580000,0x00000000ee680000,0x00000000ee680000)
+  from space 26624K, 99% used [0x00000000f0580000,0x00000000f1f7eec8,0x00000000f1f80000)
+  to   space 31744K, 0% used [0x00000000ee680000,0x00000000ee680000,0x00000000f0580000)
+ ParOldGen       total 161792K, used 39034K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 24% used [0x0000000080000000,0x000000008261e870,0x0000000089e00000)
+ Metaspace       used 86226K, capacity 90810K, committed 91096K, reserved 1128448K
+  class space    used 11562K, capacity 12496K, committed 12544K, reserved 1048576K
+Event: 5338.554 GC heap after
+Heap after GC invocations=12 (full 3):
+ PSYoungGen      total 442368K, used 31719K [0x00000000d5580000, 0x00000000f9d00000, 0x0000000100000000)
+  eden space 410624K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000ee680000)
+  from space 31744K, 99% used [0x00000000ee680000,0x00000000f0579ec8,0x00000000f0580000)
+  to   space 50176K, 0% used [0x00000000f6c00000,0x00000000f6c00000,0x00000000f9d00000)
+ ParOldGen       total 161792K, used 72538K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 44% used [0x0000000080000000,0x00000000846d6ae8,0x0000000089e00000)
+ Metaspace       used 86226K, capacity 90810K, committed 91096K, reserved 1128448K
+  class space    used 11562K, capacity 12496K, committed 12544K, reserved 1048576K
+}
+Event: 5344.137 GC heap before
+{Heap before GC invocations=13 (full 3):
+ PSYoungGen      total 442368K, used 442343K [0x00000000d5580000, 0x00000000f9d00000, 0x0000000100000000)
+  eden space 410624K, 100% used [0x00000000d5580000,0x00000000ee680000,0x00000000ee680000)
+  from space 31744K, 99% used [0x00000000ee680000,0x00000000f0579ec8,0x00000000f0580000)
+  to   space 50176K, 0% used [0x00000000f6c00000,0x00000000f6c00000,0x00000000f9d00000)
+ ParOldGen       total 161792K, used 72538K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 44% used [0x0000000080000000,0x00000000846d6ae8,0x0000000089e00000)
+ Metaspace       used 93216K, capacity 98180K, committed 98380K, reserved 1134592K
+  class space    used 12581K, capacity 13569K, committed 13684K, reserved 1048576K
+Event: 5344.285 GC heap after
+Heap after GC invocations=13 (full 3):
+ PSYoungGen      total 519168K, used 50175K [0x00000000d5580000, 0x00000000fe080000, 0x0000000100000000)
+  eden space 468992K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000f1f80000)
+  from space 50176K, 99% used [0x00000000f6c00000,0x00000000f9cffde8,0x00000000f9d00000)
+  to   space 78336K, 0% used [0x00000000f1f80000,0x00000000f1f80000,0x00000000f6c00000)
+ ParOldGen       total 161792K, used 126024K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 77% used [0x0000000080000000,0x0000000087b12278,0x0000000089e00000)
+ Metaspace       used 93216K, capacity 98180K, committed 98380K, reserved 1134592K
+  class space    used 12581K, capacity 13569K, committed 13684K, reserved 1048576K
+}
+Event: 5344.285 GC heap before
+{Heap before GC invocations=14 (full 4):
+ PSYoungGen      total 519168K, used 50175K [0x00000000d5580000, 0x00000000fe080000, 0x0000000100000000)
+  eden space 468992K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000f1f80000)
+  from space 50176K, 99% used [0x00000000f6c00000,0x00000000f9cffde8,0x00000000f9d00000)
+  to   space 78336K, 0% used [0x00000000f1f80000,0x00000000f1f80000,0x00000000f6c00000)
+ ParOldGen       total 161792K, used 126024K [0x0000000080000000, 0x0000000089e00000, 0x00000000d5580000)
+  object space 161792K, 77% used [0x0000000080000000,0x0000000087b12278,0x0000000089e00000)
+ Metaspace       used 93216K, capacity 98180K, committed 98380K, reserved 1134592K
+  class space    used 12581K, capacity 13569K, committed 13684K, reserved 1048576K
+Event: 5345.677 GC heap after
+Heap after GC invocations=14 (full 4):
+ PSYoungGen      total 519168K, used 0K [0x00000000d5580000, 0x00000000fe080000, 0x0000000100000000)
+  eden space 468992K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000f1f80000)
+  from space 50176K, 0% used [0x00000000f6c00000,0x00000000f6c00000,0x00000000f9d00000)
+  to   space 78336K, 0% used [0x00000000f1f80000,0x00000000f1f80000,0x00000000f6c00000)
+ ParOldGen       total 309248K, used 120283K [0x0000000080000000, 0x0000000092e00000, 0x00000000d5580000)
+  object space 309248K, 38% used [0x0000000080000000,0x0000000087576e18,0x0000000092e00000)
+ Metaspace       used 92099K, capacity 95884K, committed 98380K, reserved 1134592K
+  class space    used 12332K, capacity 13118K, committed 13684K, reserved 1048576K
+}
+Event: 5370.079 GC heap before
+{Heap before GC invocations=15 (full 4):
+ PSYoungGen      total 519168K, used 468992K [0x00000000d5580000, 0x00000000fe080000, 0x0000000100000000)
+  eden space 468992K, 100% used [0x00000000d5580000,0x00000000f1f80000,0x00000000f1f80000)
+  from space 50176K, 0% used [0x00000000f6c00000,0x00000000f6c00000,0x00000000f9d00000)
+  to   space 78336K, 0% used [0x00000000f1f80000,0x00000000f1f80000,0x00000000f6c00000)
+ ParOldGen       total 309248K, used 120283K [0x0000000080000000, 0x0000000092e00000, 0x00000000d5580000)
+  object space 309248K, 38% used [0x0000000080000000,0x0000000087576e18,0x0000000092e00000)
+ Metaspace       used 97117K, capacity 101492K, committed 102988K, reserved 1138688K
+  class space    used 12954K, capacity 13813K, committed 14196K, reserved 1048576K
+Event: 5370.170 GC heap after
+Heap after GC invocations=15 (full 4):
+ PSYoungGen      total 547328K, used 45938K [0x00000000d5580000, 0x0000000100000000, 0x0000000100000000)
+  eden space 468992K, 0% used [0x00000000d5580000,0x00000000d5580000,0x00000000f1f80000)
+  from space 78336K, 58% used [0x00000000f1f80000,0x00000000f4c5cbe8,0x00000000f6c00000)
+  to   space 79872K, 0% used [0x00000000fb200000,0x00000000fb200000,0x0000000100000000)
+ ParOldGen       total 309248K, used 120291K [0x0000000080000000, 0x0000000092e00000, 0x00000000d5580000)
+  object space 309248K, 38% used [0x0000000080000000,0x0000000087578e18,0x0000000092e00000)
+ Metaspace       used 97117K, capacity 101492K, committed 102988K, reserved 1138688K
+  class space    used 12954K, capacity 13813K, committed 14196K, reserved 1048576K
+}
+
+Deoptimization events (10 events):
+Event: 5386.753 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058d1528 method=com.android.tools.r8.s.a.p.u.G()Z @ 22
+Event: 5386.753 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058d1528 method=com.android.tools.r8.s.a.p.u.G()Z @ 22
+Event: 5386.755 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058f8e78 method=com.android.tools.r8.s.b.s1.a(Lcom/android/tools/r8/s/a/p/u;)Lcom/android/tools/r8/s/b/s1; @ 12
+Event: 5386.755 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058f8e78 method=com.android.tools.r8.s.b.s1.a(Lcom/android/tools/r8/s/a/p/u;)Lcom/android/tools/r8/s/b/s1; @ 12
+Event: 5386.755 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058f8e78 method=com.android.tools.r8.s.b.s1.a(Lcom/android/tools/r8/s/a/p/u;)Lcom/android/tools/r8/s/b/s1; @ 12
+Event: 5386.755 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058f8e78 method=com.android.tools.r8.s.b.s1.a(Lcom/android/tools/r8/s/a/p/u;)Lcom/android/tools/r8/s/b/s1; @ 12
+Event: 5386.755 Thread 0x000000001e773000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00000000056988b4 method=com.android.tools.r8.q.a.a.b.u0.b(I[Ljava/lang/Object;)Lcom/android/tools/r8/q/a/a/b/u0; @ 155
+Event: 5386.756 Thread 0x000000001e773000 Uncommon trap: reason=bimorphic action=maybe_recompile pc=0x00000000058f8454 method=com.android.tools.r8.s.b.s1.a(Lcom/android/tools/r8/s/a/p/u;)Lcom/android/tools/r8/s/b/s1; @ 12
+Event: 5386.858 Thread 0x000000001e76b800 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000004ddcd40 method=com.android.tools.r8.dex.m.c(I)V @ 108
+Event: 5387.473 Thread 0x000000001e773000 Uncommon trap: reason=array_check action=maybe_recompile pc=0x00000000059f051c method=java.util.TimSort.reverseRange([Ljava/lang/Object;II)V @ 27
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (10 events):
+Event: 5387.485 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e1147d50) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.492 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e120e620) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.498 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e1214ef8) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.504 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e121d270) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.509 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e12e4220) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.515 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e12eaa70) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.519 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e12f12b0) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.524 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e13b8448) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.529 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e13be380) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+Event: 5387.534 Thread 0x000000001e773000 Exception <a 'sun/nio/fs/WindowsException'> (0x00000000e13c80d8) thrown at [C:\src\AOSP-openjdk-git\hotspot\src\share\vm\prims\jni.cpp, line 710]
+
+Events (10 events):
+Event: 5386.957 Thread 0x000000001e76c800 DEOPT UNPACKING pc=0x00000000025175d0 sp=0x000000002fd7d798 mode 0
+Event: 5386.963 Thread 0x000000001e76c800 DEOPT PACKING pc=0x0000000004c75946 sp=0x000000002fd7da20
+Event: 5386.963 Thread 0x000000001e76c800 DEOPT UNPACKING pc=0x00000000025175d0 sp=0x000000002fd7d798 mode 0
+Event: 5386.967 Thread 0x000000001e76c800 DEOPT PACKING pc=0x0000000004c9acbe sp=0x000000002fd7da60
+Event: 5386.967 Thread 0x000000001e76c800 DEOPT UNPACKING pc=0x00000000025175d0 sp=0x000000002fd7d7d0 mode 0
+Event: 5386.970 Thread 0x000000001e76c800 DEOPT PACKING pc=0x0000000004c75946 sp=0x000000002fd7da50
+Event: 5386.970 Thread 0x000000001e76c800 DEOPT UNPACKING pc=0x00000000025175d0 sp=0x000000002fd7d7c8 mode 0
+Event: 5387.472 Thread 0x000000001e773000 Uncommon trap: trap_request=0xffffffd6 fr.pc=0x00000000059f051c
+Event: 5387.473 Thread 0x000000001e773000 DEOPT PACKING pc=0x00000000059f051c sp=0x000000003047d550
+Event: 5387.473 Thread 0x000000001e773000 DEOPT UNPACKING pc=0x000000000251557b sp=0x000000003047d440 mode 2
+
+
+Dynamic libraries:
+0x00007ff6a4d10000 - 0x00007ff6a4d41000 	D:\AS\jre\bin\java.exe
+0x00007fffd1940000 - 0x00007fffd1b47000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007fffcba20000 - 0x00007fffcba35000 	C:\Program Files\Avast Software\Avast\aswhook.dll
+0x00007fffd0b50000 - 0x00007fffd0c0d000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007fffcf090000 - 0x00007fffcf404000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007fffca8d0000 - 0x00007fffca961000 	C:\WINDOWS\SYSTEM32\apphelp.dll
+0x00007fffd0d90000 - 0x00007fffd0e3c000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007fffd0e40000 - 0x00007fffd0ee3000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007fffd0cf0000 - 0x00007fffd0d8d000 	C:\WINDOWS\System32\sechost.dll
+0x00007fffcfa60000 - 0x00007fffcfb81000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007fffd0570000 - 0x00007fffd071c000 	C:\WINDOWS\System32\USER32.dll
+0x00007fffcf060000 - 0x00007fffcf086000 	C:\WINDOWS\System32\win32u.dll
+0x00007fffd0a80000 - 0x00007fffd0aa9000 	C:\WINDOWS\System32\GDI32.dll
+0x00007fffcee20000 - 0x00007fffcef32000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007fffcef40000 - 0x00007fffcefdd000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007fffcf6b0000 - 0x00007fffcf7c1000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007fffb5b20000 - 0x00007fffb5dc5000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22000.120_none_9d947278b86cc467\COMCTL32.dll
+0x00007fffd10b0000 - 0x00007fffd10e1000 	C:\WINDOWS\System32\IMM32.DLL
+0x0000000072200000 - 0x00000000722d2000 	D:\AS\jre\jre\bin\msvcr100.dll
+0x00000000717f0000 - 0x000000007203b000 	D:\AS\jre\jre\bin\server\jvm.dll
+0x00007fffd18f0000 - 0x00007fffd18f8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007fffbe520000 - 0x00007fffbe529000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007fffd0720000 - 0x00007fffd078f000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007fffcabe0000 - 0x00007fffcac13000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007fffcac20000 - 0x00007fffcac2a000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007fffca820000 - 0x00007fffca82f000 	D:\AS\jre\jre\bin\verify.dll
+0x00007fffca460000 - 0x00007fffca489000 	D:\AS\jre\jre\bin\java.dll
+0x00007fffb7be0000 - 0x00007fffb7bf6000 	D:\AS\jre\jre\bin\zip.dll
+0x00007fffcfdc0000 - 0x00007fffd0569000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007fffcce80000 - 0x00007fffcd6e2000 	C:\WINDOWS\SYSTEM32\windows.storage.dll
+0x00007fffd10f0000 - 0x00007fffd1468000 	C:\WINDOWS\System32\combase.dll
+0x00007fffccd10000 - 0x00007fffcce76000 	C:\WINDOWS\SYSTEM32\wintypes.dll
+0x00007fffcf830000 - 0x00007fffcf91a000 	C:\WINDOWS\System32\SHCORE.dll
+0x00007fffd0c90000 - 0x00007fffd0ced000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007fffced50000 - 0x00007fffced71000 	C:\WINDOWS\SYSTEM32\profapi.dll
+0x00007fffb7770000 - 0x00007fffb778a000 	D:\AS\jre\jre\bin\net.dll
+0x00007fffce450000 - 0x00007fffce4b7000 	C:\WINDOWS\system32\mswsock.dll
+0x00007fffb61d0000 - 0x00007fffb61e3000 	D:\AS\jre\jre\bin\nio.dll
+0x00007fffbfa80000 - 0x00007fffbfaa7000 	C:\Users\user\.gradle\native\f6784746aeab05261644944871eae4fe03e0ef1612fff0a4a95f87b438bc6780\windows-amd64\native-platform.dll
+0x00007fffc83b0000 - 0x00007fffc83bd000 	D:\AS\jre\jre\bin\management.dll
+0x00007fffce690000 - 0x00007fffce6a8000 	C:\WINDOWS\SYSTEM32\CRYPTSP.dll
+0x00007fffcdfa0000 - 0x00007fffcdfd5000 	C:\WINDOWS\system32\rsaenh.dll
+0x00007fffce540000 - 0x00007fffce569000 	C:\WINDOWS\SYSTEM32\USERENV.dll
+0x00007fffce810000 - 0x00007fffce837000 	C:\WINDOWS\SYSTEM32\bcrypt.dll
+0x00007fffcefe0000 - 0x00007fffcf060000 	C:\WINDOWS\System32\bcryptprimitives.dll
+0x00007fffce6b0000 - 0x00007fffce6bc000 	C:\WINDOWS\SYSTEM32\CRYPTBASE.dll
+0x00007fffcda90000 - 0x00007fffcdabd000 	C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+0x00007fffd0b40000 - 0x00007fffd0b49000 	C:\WINDOWS\System32\NSI.dll
+0x00007fffcd770000 - 0x00007fffcd789000 	C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL
+0x00007fffcd750000 - 0x00007fffcd76e000 	C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL
+0x00007fffcdb70000 - 0x00007fffcdc57000 	C:\WINDOWS\SYSTEM32\DNSAPI.dll
+0x00007fffcba50000 - 0x00007fffcba5c000 	C:\WINDOWS\SYSTEM32\WINNSI.DLL
+0x00007fffb4bc0000 - 0x00007fffb4be4000 	D:\AS\jre\jre\bin\sunec.dll
+0x00007fffc7860000 - 0x00007fffc786a000 	C:\Windows\System32\rasadhlp.dll
+0x00007fffcba60000 - 0x00007fffcbae1000 	C:\WINDOWS\System32\fwpuclnt.dll
+0x00007fffcba00000 - 0x00007fffcba0b000 	D:\AS\jre\jre\bin\sunmscapi.dll
+0x00007fffcf540000 - 0x00007fffcf6a2000 	C:\WINDOWS\System32\CRYPT32.dll
+
+VM Arguments:
+jvm_args: -Xmx2048m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant 
+java_command: org.gradle.launcher.daemon.bootstrap.GradleDaemon 6.5
+java_class_path (initial): C:\Users\user\.gradle\wrapper\dists\gradle-6.5-bin\6nifqtx7604sqp1q6g8wikw7p\gradle-6.5\lib\gradle-launcher-6.5.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\AdoptOpenJDK\jdk-8.0.282.8-hotspot\
+PATH=C:\Program Files\AdoptOpenJDK\jdk-8.0.282.8-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\MySQL\MySQL Server 5.5\bin;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Users\user\AppData\Local\Microsoft\WindowsApps;C:\Program Files (x86)\Nmap;C:\Program Files\Azure Data Studio\bin;D:\php;C:\Users\user\AppData\Local\Microsoft\WindowsApps;
+USERNAME=user
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 11, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 22000 (10.0.22000.120)
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 142 stepping 11, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 12466484k(368524k free), swap 26967676k(5712k free)
+
+vm_info: OpenJDK 64-Bit Server VM (25.242-b01) for windows-amd64 JRE (1.8.0_242-release-1644-b01), built by "builder" with MS VC++ 10.0 (VS2010)
+
+time: Thu Aug 19 09:04:17 2021
+timezone: Malay Peninsula Standard Time
+elapsed time: 5387 seconds (0d 1h 29m 47s)
+

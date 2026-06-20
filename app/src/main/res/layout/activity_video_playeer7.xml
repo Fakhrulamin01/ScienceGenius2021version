@@ -1,0 +1,58 @@
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/linearID"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgpages"
+    android:orientation="vertical">
+
+
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9669BEC"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0"
+        app:title="          Constellation"
+        app:titleMargin="10dp"
+        app:titleTextColor="#000000" />
+
+    <ImageView
+        android:id="@+id/scienceskillBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_x="10dp"
+        android:layout_y="15dp"
+        app:srcCompat="@drawable/back" />
+
+
+    <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+        android:id="@+id/youtube_player_views1"
+        android:layout_width="385dp"
+        android:layout_height="213dp"
+        android:layout_marginTop="16dp"
+        android:layout_x="20dp"
+        android:layout_y="75dp"
+        app:autoPlay="false"
+        app:showFullScreenButton="false"
+        app:videoId="u6VrtiWouiE" />
+
+    <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+        android:id="@+id/youtube_player_views2"
+        android:layout_width="385dp"
+        android:layout_height="213dp"
+        android:layout_marginTop="16dp"
+        android:layout_x="20dp"
+        android:layout_y="296dp"
+        app:autoPlay="false"
+        app:showFullScreenButton="false"
+        app:videoId="TQNH_0lMqF0" />
+
+
+</AbsoluteLayout>

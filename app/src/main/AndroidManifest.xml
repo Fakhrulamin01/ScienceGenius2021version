@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.sciencegenius">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ScienceGenius">
+        <activity android:name=".chapterTwelvee"></activity>
+        <activity android:name=".chapterSixx" />
+        <activity android:name=".chapterEightt" />
+        <activity android:name=".chapterSevenn" />
+        <activity android:name=".chapterTenn" />
+        <activity android:name=".chapterNinee" />
+        <activity android:name=".chapterFivee" />
+        <activity android:name=".quiz2">
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarTheme"
+            android:windowSoftInputMode="adjustResize">
+        </activity>
+        <activity android:name=".videoPlayeer8" />
+        <activity android:name=".videoPlayeer7" />
+        <activity android:name=".videoPlayeer6" />
+        <activity android:name=".chapterEleveen" />
+        <activity android:name=".Quiz">
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarTheme"
+            android:windowSoftInputMode="adjustResize">
+        </activity>
+        <activity android:name=".VideoPlayer5" />
+        <activity android:name=".VideoPlayer4" />
+        <activity android:name=".videoPlayer3" />
+        <activity android:name=".chapterFour" />
+        <activity android:name=".VideoPlayer2" />
+        <activity android:name=".allCategories" />
+        <activity android:name=".chapterThree" />
+        <activity android:name=".introPage" />
+        <activity android:name=".chapterTwo" />
+        <activity android:name=".askHelp" />
+        <activity android:name=".VideoPlayer" />
+        <activity android:name=".ResultActivity">
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarTheme" >
+        </activity>
+        <activity
+            android:name=".QuizQuestionsActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".HomePage" />
+        <activity
+            android:name=".chapterOne"
+            android:parentActivityName=".SecondActivity" />
+        <activity android:name=".SecondActivity" />
+        <activity android:name=".MainActivity" />
+        <activity android:name=".SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

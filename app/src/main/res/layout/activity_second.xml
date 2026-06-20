@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgpages"
+    tools:context=".SecondActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9669BEC"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0"
+        app:title="          ScienceGenius"
+        app:titleMargin="10dp"
+        app:titleTextColor="#000000" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="11dp"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/back" />
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:background="@drawable/bgpages"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnChapter1"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 1: Science Process skill"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/btnChapter2"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 2: Science Room Rule"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter1" />
+
+            <Button
+                android:id="@+id/btnChapter3"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 3: microorganism"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter2" />
+
+            <Button
+                android:id="@+id/btnChapter4"
+                android:layout_width="250dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 4: Interaction among living things"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter3" />
+
+            <Button
+                android:id="@+id/btnChapter5"
+                android:layout_width="250dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 5: preservation and conservation"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter4" />
+
+            <Button
+                android:id="@+id/btnChapter6"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 6 : force"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter5" />
+
+            <Button
+                android:id="@+id/btnChapter7"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 7: speed"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter6" />
+
+            <Button
+                android:id="@+id/btnChapter8"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 8: food preservation"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter7" />
+
+            <Button
+                android:id="@+id/btnChapter9"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 9: waste materials"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter8" />
+
+            <Button
+                android:id="@+id/btnChapter10"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 10: eclipse"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter9" />
+
+            <Button
+                android:id="@+id/btnChapter11"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 11: constellations"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter10" />
+
+            <Button
+                android:id="@+id/btnChapter12"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="80dp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/bubblegum_sans"
+                android:text="Chapter 12: machines"
+                android:textColor="#252222"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChapter11" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

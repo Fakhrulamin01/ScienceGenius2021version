@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">ScienceGenius</string>
+    <string name="description_txt">
+
+          <br><b> SCIENCE PROCESS SKILLS </b></br>
+
+    </string>
+    <string name="manipulative_skills">
+
+        <br>1.Using and handling apparatus and material correctly \n</br>
+        <br>2.Handling Specimen correctly and carefully \n</br>
+        <br>3.Sketching specimen,science apparatus and materials correctly \n</br>
+        <br>4.Cleaning apparatus and material correctly \n</br>
+        <br>5.Storing science apparatus ans substance correctly and safely </br>
+
+
+
+    </string>
+    <string name="processskills">
+
+        <br>• Observing \n</br>
+        <br>• Classifying \n</br>
+        <br>• Measuring and using numbers\n</br>
+        <br>• Inferring \n</br>
+        <br>• Predicting \n</br>
+        <br>• Communicating \n</br>
+        <br>• Using space and time relationship \n</br>
+        <br>• Interpreting data \n</br>
+        <br>• Defining operationally \n</br>
+        <br>• Controlling variables\n</br>
+        <br>• Formulating/making hypothesis \n</br>
+        <br>• Experimenting \n</br>
+
+
+    </string>
+    <string name="scienceroomrule">
+
+           <br><b> Science Room Rule </b></br>
+
+
+
+    </string>
+    <string name="rule">
+
+        <br>1.Enter the science room with teachers permission \n</br>
+        <br>2.Open the windows and switch on the fan for a clean air circulation \n</br>
+        <br>3.Carry out the activity according to teacher instruction \n</br>
+        <br>4.Long hair need to tie up when doing an experiment to avoid any incident \n</br>
+        <br>5.Light up the bunsen using lighter \n   </br>
+        <br>6.Wet any burning substances before disposing it into wasted paper basket \n   </br>
+        <br>7.Do not smell or touch any substance without the teacher permission \n   </br>
+        <br>8.Disposed the liquid waste into the sink while the tap water is running \n   </br>
+        <br>9.Disposed the solid waste into waste paper basket \n  </br>
+       <br>10.First aid kit should be well-equipped and easily seen \n  </br>
+       <br>11.Report immediately to the teacher for any accidents,injuries or damages \n   </br>
+       <br>12.Use the first aid kit with the help from teacher \n  </br>
+       <br>13.Throw rubbish into the dustbin \n   </br>
+       <br>14.Arrange the stools and clean up the science room before leaving \n </br>
+
+    </string>
+    <string name="expand_all">EXPAND ALL</string>
+    <string name="micro_breath">
+
+       • Microorganism breathe.They take in oxygen and release carbon dioxide
+
+      </string>
+    <string name="micro_grow">
+
+        • Microorganism grow and reproduce like other living things.Microorganism need water,food and a suitable temperature and environment to grow well.
+
+    </string>
+    <string name="micro_move">
+
+        <br>• Microorganism moves toward food sources and away from unfavorable stimuli such as acids and bright light. \n </br>
+        <br>• Microorganism have special structures such as cilia and flagella to help them move.</br>
+
+    </string>
+    <string name="micro_use">
+
+        <br>1.Recycles by decomposition \n</br>
+        <br>2.Decomposes other organism \n</br>
+        <br>3.Decomposes dead remains and waste products \n</br>
+        <br>4.In food: yogurt, cheese, mushrooms \n</br>
+        <br>5.In industrial products: leather, textiles \n</br>
+        <br>6.In medicine: vaccines, antibiotics, vitamins \n</br>
+
+    </string>
+
+    <string name="micro_harm">
+
+        <br>1.Can cause diseases in humans animals and plants \n</br>
+        <br>2.Can be used as a carrier of disease \n</br>
+        <br>3.Spreads diseases and viruses \n</br>
+        <br>4.Spoils food \n</br>
+
+    </string>
+
+
+</resources>

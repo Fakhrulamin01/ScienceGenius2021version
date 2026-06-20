@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bgpages"
+    tools:context=".askHelp">
+
+    <ImageButton
+        android:id="@+id/buttonHelp"
+        android:layout_width="89dp"
+        android:layout_height="79dp"
+        android:layout_x="165dp"
+        android:layout_y="227dp"
+        app:srcCompat="@drawable/ws" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="2dp"
+        android:layout_y="107dp"
+        android:text="Click Image below to ask Teacher directly:"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/buttonHelp2"
+        android:layout_width="89dp"
+        android:layout_height="79dp"
+        android:layout_x="166dp"
+        android:layout_y="341dp"
+        app:srcCompat="@drawable/tele" />
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9669BEC"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:title="Ask for help" />
+</AbsoluteLayout>
